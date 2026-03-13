@@ -190,23 +190,6 @@ jupyter notebook "Random Forest.ipynb"
 
 ---
 
-## 📄 License / 许可证
-
-This project is licensed under the MIT License.
-
-本项目采用 MIT 许可证。
-
----
-
-## 👥 Group Members / 小组成员
-
-**Course:** SDSC8009
-**Project Type:** Group Assignment
-**Institution:** City University
-**Date:** 2024-11
-
----
-
 ## 📧 Contact / 联系方式
 
 **GitHub:** https://github.com/Moshenluo
